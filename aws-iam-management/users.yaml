@@ -1,0 +1,7 @@
+users:
+  - username: "umer"
+    role : ["AdministratorAccess"]
+  - username: "summaiya"
+    role : ["AIDevOpsAgentAccessPolicy"]
+  - username: "zia"
+    role : ["AIOpsOperatorAccess", "AlexaForBusinessFullAccess"]
